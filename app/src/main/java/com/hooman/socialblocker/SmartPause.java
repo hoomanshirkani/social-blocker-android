@@ -53,6 +53,7 @@ final class SmartPause {
 
     static boolean driving(Context c) {
         if (NAV_APPS.contains(foreground)) return true;
+        if (DriveGuard.navigatingRecently()) return true; // مثلاً وسط مسیریابی تماس آمده
         UiModeManager um = (UiModeManager) c.getSystemService(Context.UI_MODE_SERVICE);
         if (um != null && um.getCurrentModeType() == Configuration.UI_MODE_TYPE_CAR) return true; // Android Auto / حالت ماشین
         // مسیریابی فعال در پس‌زمینه (نوتیفیکیشن دائمی مسیریابی) — اگر دسترسی نوتیفیکیشن داریم
@@ -78,6 +79,7 @@ final class SmartPause {
     /** دلیل اینکه الان نباید مزاحم شد (NONE = آزاد) */
     static int reason(Context c, boolean includeTyping) {
         if (inCall(c)) return CALL;
+        if (DriveGuard.CALL_APPS.contains(foreground) && DriveGuard.navigatingRecently()) return CALL; // زنگ واتساپ/ایمو
         if (driving(c)) return DRIVING;
         if (includeTyping && typing()) return TYPING;
         return NONE;

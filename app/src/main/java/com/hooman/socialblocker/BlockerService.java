@@ -106,7 +106,20 @@ public class BlockerService extends AccessibilityService {
         ServiceGuard.cancelWarning(this);
     }
 
+    private final android.os.Handler driveHandler = new android.os.Handler(android.os.Looper.getMainLooper());
+    private final Runnable driveTick = new Runnable() {
+        @Override
+        public void run() {
+            try {
+                DriveGuard.tick(BlockerService.this);
+            } catch (Throwable ignored) {}
+            driveHandler.postDelayed(this, 2000);
+        }
+    };
+
     private void connect() {
+        driveHandler.removeCallbacks(driveTick);
+        driveHandler.postDelayed(driveTick, 2000);
         InputMethodManager imm = (InputMethodManager) getSystemService(INPUT_METHOD_SERVICE);
         if (imm != null) {
             for (InputMethodInfo info : imm.getEnabledInputMethodList()) ignored.add(info.getPackageName());
@@ -145,6 +158,7 @@ public class BlockerService extends AccessibilityService {
         }
         if (windowChanged && !ignored.contains(pkg)) {
             SmartPause.onForeground(pkg);
+            DriveGuard.onForeground(this, pkg, event.getClassName());
             AutoRotate.onForeground(this, pkg);
             FirewallVpnService.foregroundChanged(pkg);
         }
@@ -388,6 +402,7 @@ public class BlockerService extends AccessibilityService {
 
     @Override
     public void onDestroy() {
+        driveHandler.removeCallbacks(driveTick);
         if (eyeCare != null) eyeCare.destroy();
         eyeCare = null;
         instance = null;

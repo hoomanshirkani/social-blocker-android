@@ -47,6 +47,8 @@ final class AutoRotate {
         try {
             if (pkg == null || NEUTRAL.contains(pkg) || pkg.equals(c.getPackageName())) return;
             if (!isEnabled(c) || !canWrite(c)) return;
+            // وسط تماس یا صفحه تماس: چرخش را تغییر نده تا Waze بعد از تماس همان‌طور بماند
+            if (SmartPause.inCall(c) || DriveGuard.CALL_APPS.contains(pkg)) return;
             if (getApps(c).contains(pkg)) turnOn(c);
             else restore(c);
         } catch (Throwable ignored) {}

@@ -54,6 +54,27 @@ public class RotateActivity extends Activity {
         });
         perm.setOnClickListener(v -> askPermission());
         findViewById(R.id.rotPick).setOnClickListener(v -> pick());
+        Switch ret = findViewById(R.id.returnNavSwitch);
+        ret.setChecked(Prefs.isReturnToNav(this));
+        ret.setOnCheckedChangeListener((b, on) -> Prefs.setReturnToNav(this, on));
+        findViewById(R.id.fullScreenHelp).setOnClickListener(v -> new AlertDialog.Builder(this)
+                .setTitle(R.string.fsi_button)
+                .setMessage(R.string.fsi_help)
+                .setPositiveButton(R.string.nf_open_settings, (d, w) -> {
+                    try {
+                        if (android.os.Build.VERSION.SDK_INT >= 34) {
+                            startActivity(new Intent(Settings.ACTION_MANAGE_APP_USE_FULL_SCREEN_INTENT,
+                                    Uri.parse("package:com.whatsapp")));
+                        } else {
+                            startActivity(new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
+                                    Uri.parse("package:com.whatsapp")));
+                        }
+                    } catch (Exception e) {
+                        try { startActivity(new Intent(Settings.ACTION_SETTINGS)); } catch (Exception ignored) {}
+                    }
+                })
+                .setNegativeButton(R.string.cancel, null)
+                .show());
     }
 
     @Override
