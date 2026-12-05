@@ -32,7 +32,7 @@ jobs:
         run: |
           chmod +x gradlew
           set -o pipefail
-          ./gradlew --no-daemon assembleFullRelease 2>&1 | tee /tmp/build.log
+          ./gradlew --no-daemon assembleFullRelease assembleLiteRelease 2>&1 | tee /tmp/build.log
 
       # اگر بیلد شکست خورد، لاگ در شاخه ci-log ذخیره می‌شود تا راحت بررسی شود
       # If the build fails, save the log to the ci-log branch for easy debugging
