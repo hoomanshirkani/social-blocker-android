@@ -341,13 +341,7 @@
     <string name="pro_owned_sub">Thank you for your support!</string>
     <string name="pro_open_source">Open-source version: all Pro features are free</string>
     <string name="pro_features_header">PRO FEATURES</string>
-    <string name="pro_features">🗓  Free time by weekday — e.g. weekends 10:00–22:00 everything is allowed
-🌍  Website blocking in browsers (Chrome, Firefox, Samsung, Edge, Brave…)
-👤  Notifications only from chosen people (Telegram, WhatsApp…)
-📱  Firewall: internet only while an app is in use
-⏱  Firewall: periodic internet (e.g. 10 s every minute)
-⚡  Firewall: short burst when the screen turns on/off
-🌐  “All apps” firewall policies</string>
+    <string name="pro_features">🗓  Free time by weekday — e.g. weekends 10:00–22:00 everything is allowed\n🌍  Website blocking in browsers (Chrome, Firefox, Samsung, Edge, Brave…)\n👤  Notifications only from chosen people (Telegram, WhatsApp…)\n📱  Firewall: internet only while an app is in use\n⏱  Firewall: periodic internet (e.g. 10 s every minute)\n⚡  Firewall: short burst when the screen turns on/off\n🌐  “All apps” firewall policies</string>
     <string name="pro_free_header">ALWAYS FREE</string>
     <string name="pro_free_list">App blocking, daily allowance, password &amp; lock, firewall (free / always blocked), eye care, warm filter, notification digest.</string>
     <string name="pro_buy">Get Pro</string>
@@ -437,7 +431,5 @@
     <string name="return_nav">🚗 Back to navigation after a call</string>
     <string name="return_nav_sub">If a phone, WhatsApp, imo, Telegram… call comes in while you navigate (Waze, Google Maps…), the navigation app is brought back to the front as soon as the call ends or you decline it. During the call, auto-rotate and the firewall leave the navigation app alone.</string>
     <string name="fsi_button">📵 Calls as a banner instead of full screen</string>
-    <string name="fsi_help">WhatsApp, imo and other messengers can cover the whole screen when a call comes in. If you turn off their «Full screen notifications» permission, a call shows only as a banner at the top while you use the phone (it still rings), and Waze stays visible.
-
-In the next screen (Android 14+: Settings › Apps › Special app access › Full screen notifications) turn it off for WhatsApp, imo and other call apps. Note: on the lock screen these calls then appear as a normal notification.</string>
+    <string name="fsi_help">WhatsApp, imo and other messengers can cover the whole screen when a call comes in. If you turn off their «Full screen notifications» permission, a call shows only as a banner at the top while you use the phone (it still rings), and Waze stays visible.\n\nIn the next screen (Android 14+: Settings › Apps › Special app access › Full screen notifications) turn it off for WhatsApp, imo and other call apps. Note: on the lock screen these calls then appear as a normal notification.</string>
 </resources>

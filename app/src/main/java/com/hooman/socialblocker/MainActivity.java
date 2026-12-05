@@ -232,6 +232,7 @@ public class MainActivity extends Activity {
         int fwSub = !fw ? R.string.row_fw_off
                 : Prefs.isSchedEnabled(this) ? R.string.row_fw_sched : R.string.row_fw_on;
         setRow(rowFw, "🌐", R.string.row_fw_title, getString(fwSub), fw);
+        rowFw.setVisibility(BuildConfig.HAS_FIREWALL ? View.VISIBLE : View.GONE);
         boolean pro = Pro.isPro(this);
         String star = pro ? "" : "  ⭐";
         boolean ft = FreeTime.isEnabled(this) && pro;

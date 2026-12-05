@@ -42,6 +42,20 @@ android {
         manifestPlaceholders = [admobAppId: admobApp]
         buildConfigField "String", "ADMOB_REWARDED_ID", "\"${admobRewarded}\""
         buildConfigField "boolean", "PRO_GATED", System.getenv('SB_UPLOAD_KEYSTORE') ? "true" : "false"
+        buildConfigField "boolean", "HAS_FIREWALL", "true"
+    }
+
+    // full = همه امکانات (GitHub و گوگل‌پلی).
+    // lite = «طرح B» برای گوگل‌پلی بدون فایروال VPN، فقط اگر گوگل برای VpnService حساب شرکتی بخواهد.
+    flavorDimensions "dist"
+    productFlavors {
+        full {
+            dimension "dist"
+        }
+        lite {
+            dimension "dist"
+            buildConfigField "boolean", "HAS_FIREWALL", "false"
+        }
     }
 
     // یک کلید امضای ثابت داخل مخزن، تا APKهای ساخته‌شده روی هر کامپیوتر و روی GitHub

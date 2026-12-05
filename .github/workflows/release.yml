@@ -32,7 +32,7 @@ jobs:
         run: |
           chmod +x gradlew
           set -o pipefail
-          ./gradlew --no-daemon assembleRelease 2>&1 | tee /tmp/build.log
+          ./gradlew --no-daemon assembleFullRelease 2>&1 | tee /tmp/build.log
 
       # اگر بیلد شکست خورد، لاگ در شاخه ci-log ذخیره می‌شود تا راحت بررسی شود
       # If the build fails, save the log to the ci-log branch for easy debugging
@@ -54,7 +54,7 @@ jobs:
         run: |
           VERSION=$(./gradlew -q --no-daemon printVersion | tail -n 1)
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
-          cp app/build/outputs/apk/release/app-release.apk "SocialBlocker-v$VERSION.apk"
+          cp app/build/outputs/apk/full/release/app-full-release.apk "SocialBlocker-v$VERSION.apk"
 
       # نسخه گوگل‌پلی (AAB) فقط اگر کلید آپلود در Secrets تعریف شده باشد. راهنما: docs/PLAY_RELEASE.md
       # Google Play bundle (AAB), only when the upload key is stored in repository secrets.
@@ -71,10 +71,17 @@ jobs:
           if [ -z "$KEYSTORE_B64" ]; then echo "No upload key in secrets, skipping AAB"; exit 0; fi
           echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
           export SB_UPLOAD_KEYSTORE="$RUNNER_TEMP/upload.jks"
-          ./gradlew --no-daemon bundleRelease
-          cp app/build/outputs/bundle/release/app-release.aab "SocialBlocker-v${{ steps.ver.outputs.version }}-play.aab"
+          ./gradlew --no-daemon bundleFullRelease bundleLiteRelease
+          cp app/build/outputs/bundle/fullRelease/app-full-release.aab "SocialBlocker-v${{ steps.ver.outputs.version }}-play.aab"
+          # طرح B: بدون فایروال (فقط اگر گوگل نسخه کامل را به خاطر VpnService رد کند)
+          cp app/build/outputs/bundle/liteRelease/app-lite-release.aab "SocialBlocker-v${{ steps.ver.outputs.version }}-play-nofirewall.aab"
           rm -f "$RUNNER_TEMP/upload.jks"
-          echo "file=SocialBlocker-v${{ steps.ver.outputs.version }}-play.aab" >> "$GITHUB_OUTPUT"
+          {
+            echo "file<<EOF"
+            echo "SocialBlocker-v${{ steps.ver.outputs.version }}-play.aab"
+            echo "SocialBlocker-v${{ steps.ver.outputs.version }}-play-nofirewall.aab"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2

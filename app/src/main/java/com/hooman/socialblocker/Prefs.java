@@ -103,7 +103,7 @@ public final class Prefs {
     static boolean isActive(Context c) { return isBlocking(c) && !isPaused(c); }
 
     // ---------- فایروال ----------
-    static boolean isFwEnabled(Context c) { return sp(c).getBoolean("fw_enabled", false); }
+    static boolean isFwEnabled(Context c) { return BuildConfig.HAS_FIREWALL && sp(c).getBoolean("fw_enabled", false); }
 
     static void setFwEnabled(Context c, boolean on) { sp(c).edit().putBoolean("fw_enabled", on).commit(); }
 

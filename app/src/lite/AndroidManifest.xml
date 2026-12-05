@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- طرح B گوگل‌پلی: فایروال VPN حذف شده است -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application>
+        <service
+            android:name=".FirewallVpnService"
+            tools:node="remove" />
+        <activity
+            android:name=".FirewallActivity"
+            tools:node="remove" />
+    </application>
+</manifest>
