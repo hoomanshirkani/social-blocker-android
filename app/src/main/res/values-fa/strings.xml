@@ -428,4 +428,18 @@
     <string name="return_nav_sub">اگر وسط مسیریابی (Waze، گوگل‌مپ…) تماس تلفنی، واتساپ، ایمو، تلگرام… بیاید، همین که تماس تمام شود یا ردش کنی، اپ مسیریابی دوباره جلو صفحه می‌آید. در طول تماس هم چرخش صفحه و فایروال به اپ مسیریابی دست نمی‌زنند.</string>
     <string name="fsi_button">📵 تماس‌ها به صورت بنر، نه تمام‌صفحه</string>
     <string name="fsi_help">واتساپ، ایمو و پیام‌رسان‌های دیگر موقع زنگ خوردن کل صفحه را می‌گیرند. اگر مجوز «Full screen notifications / اعلان تمام‌صفحه» را برایشان خاموش کنی، وقتی با گوشی کار می‌کنی تماس فقط به صورت یک بنر بالای صفحه نشان داده می‌شود (زنگ هم می‌خورد) و Waze سر جایش می‌ماند.\n\nدر صفحه بعد (اندروید ۱۴ به بعد: Settings › Apps › Special app access › Full screen notifications) آن را برای واتساپ، ایمو و بقیه اپ‌های تماس خاموش کن. توجه: روی صفحه قفل، این تماس‌ها به صورت نوتیفیکیشن عادی دیده می‌شوند.</string>
+    <string name="home_focus">تمرکز</string>
+    <string name="home_health">سلامتی و آرامش</string>
+    <string name="home_more">بیشتر</string>
+    <string name="home_hero_sub">%1$d اپ در لیست مسدود · برای مدیریت بزن</string>
+    <string name="home_acc_warning">⚠️ سرویس دسترسی‌پذیری خاموش است — مسدودسازی، محافظ چشم و حالت رانندگی کار نمی‌کنند. برای تنظیم بزن.</string>
+    <string name="tile_blocker">مسدودسازی اپ‌ها</string>
+    <string name="tile_blocker_sub">%1$d اپ · سهمیه روزانه</string>
+    <string name="tile_on">روشن</string>
+    <string name="tile_off">خاموش</string>
+    <string name="tile_digest">خلاصه نوتیفیکیشن</string>
+    <string name="tile_setup">راه‌اندازی و مجوزها</string>
+    <string name="tile_setup_sub">%1$d از %2$d انجام شده</string>
+    <string name="tile_pro_sub">باز کردن همه امکانات</string>
+    <string name="tile_about_sub">نسخه، حریم خصوصی، تماس</string>
 </resources>

@@ -15,6 +15,7 @@ import android.text.TextWatcher;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
+import android.view.ViewGroup;
 import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
@@ -43,6 +44,9 @@ public class MainActivity extends Activity {
     private Spinner limitUnit;
     private ListView list;
     private AppLoader.Adapter adapter;
+    static final String EXTRA_MODE = "mode";
+    static final String MODE_SETUP = "setup";
+    private boolean setupMode;
 
     private final Handler handler = new Handler(Looper.getMainLooper());
     private final Runnable ticker = new Runnable() {
@@ -64,6 +68,24 @@ public class MainActivity extends Activity {
         list = findViewById(R.id.appList);
         View h = getLayoutInflater().inflate(R.layout.main_header, list, false);
         list.addHeaderView(h, null, false);
+        // این صفحه دو حالت دارد: «مسدودسازی» (پیش‌فرض، از صفحه اصلی) و «راه‌اندازی و مجوزها»
+        setupMode = MODE_SETUP.equals(getIntent().getStringExtra(EXTRA_MODE));
+        if (getActionBar() != null) getActionBar().setDisplayHomeAsUpEnabled(true);
+        if (setupMode) {
+            setTitle(R.string.tile_setup);
+            ViewGroup root = (ViewGroup) h;
+            for (int i = 0; i < root.getChildCount(); i++) {
+                View c = root.getChildAt(i);
+                int id = c.getId();
+                if (id != R.id.setupTitle && id != R.id.setupCard && id != R.id.accWarning) c.setVisibility(View.GONE);
+            }
+        } else {
+            setTitle(R.string.tile_blocker);
+            h.findViewById(R.id.setupTitle).setVisibility(View.GONE);
+            h.findViewById(R.id.setupCard).setVisibility(View.GONE);
+            h.findViewById(R.id.toolsTitle).setVisibility(View.GONE);
+            h.findViewById(R.id.toolsCard).setVisibility(View.GONE);
+        }
 
         statusCard = h.findViewById(R.id.statusCard);
         statusIcon = h.findViewById(R.id.statusIcon);
@@ -140,6 +162,7 @@ public class MainActivity extends Activity {
         h.findViewById(R.id.chipAll).setOnClickListener(v -> addAll(adapter.shownPkgs()));
         h.findViewById(R.id.chipNone).setOnClickListener(v -> removeAll(adapter.shownPkgs()));
 
+        if (setupMode) return; // در حالت راه‌اندازی لیست اپ‌ها لازم نیست
         if (!Prefs.hasPassword(this)) showSetPasswordDialog(true);
         AppLoader.load(this, Prefs.getBlocked(this), adapter::setItems);
     }
@@ -536,4 +559,10 @@ public class MainActivity extends Activity {
     }
 
     private void toast(int res) { Toast.makeText(this, res, Toast.LENGTH_SHORT).show(); }
+
+    @Override
+    public boolean onNavigateUp() {
+        finish();
+        return true;
+    }
 }

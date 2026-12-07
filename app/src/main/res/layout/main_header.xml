@@ -225,10 +225,12 @@
 
     <!-- راه‌اندازی -->
     <TextView
+        android:id="@+id/setupTitle"
         style="@style/SectionTitle"
         android:text="@string/section_setup" />
 
     <LinearLayout
+        android:id="@+id/setupCard"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@drawable/bg_card"
@@ -272,10 +274,12 @@
 
     <!-- مراقبت از چشم -->
     <TextView
+        android:id="@+id/toolsTitle"
         style="@style/SectionTitle"
         android:text="@string/section_eye" />
 
     <LinearLayout
+        android:id="@+id/toolsCard"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@drawable/bg_card"
