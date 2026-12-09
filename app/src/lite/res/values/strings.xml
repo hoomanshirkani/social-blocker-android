@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="pro_features">🗓  Free time by weekday — e.g. weekends 10:00–22:00 everything is allowed\n🌍  Website blocking in browsers (Chrome, Firefox, Samsung, Edge, Brave…)\n👤  Notifications only from chosen people (Telegram, WhatsApp…)</string>
+    <string name="disc_acc_msg">Social Blocker+ uses the Android Accessibility Service API to:\n\n• detect which app is currently on screen, so blocked apps can be closed and the daily time limit can be counted;\n• read the address bar of supported browsers, only to recognise websites you put on your block list;\n• show the eye-care break screen and the warm screen filter, and postpone breaks while you navigate, are in a call or are typing (only the time of typing is noted, never the text);\n• tell the firewall which app you are using (\"only while in use\" rule).\n\nThis data is processed only on your device. It is never stored, collected, sent to a server or shared with anyone. You can turn the service off at any time in Android Settings when blocking is off.</string>
 </resources>

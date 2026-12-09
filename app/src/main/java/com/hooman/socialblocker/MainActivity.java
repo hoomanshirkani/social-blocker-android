@@ -148,6 +148,11 @@ public class MainActivity extends Activity {
                 R.string.disc_acc_title, R.string.disc_acc_msg,
                 () -> startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))));
         rowAdmin.setOnClickListener(v -> onAdmin());
+        if (!BuildConfig.HAS_LOCK) { // نسخه گوگل‌پلی: بدون ضد حذف و قفل تنظیمات
+            rowAdmin.setVisibility(View.GONE);
+            h.findViewById(R.id.protectTitle).setVisibility(View.GONE);
+            h.findViewById(R.id.protectCard).setVisibility(View.GONE);
+        }
         rowFw.setOnClickListener(v -> startActivity(new Intent(this, FirewallActivity.class)));
         rowEye.setOnClickListener(v -> startActivity(new Intent(this, EyeCareActivity.class)));
         rowDigest.setOnClickListener(v -> startActivity(new Intent(this, DigestActivity.class)));

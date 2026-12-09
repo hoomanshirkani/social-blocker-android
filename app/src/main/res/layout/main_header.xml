@@ -353,10 +353,12 @@
 
     <!-- محافظت -->
     <TextView
+        android:id="@+id/protectTitle"
         style="@style/SectionTitle"
         android:text="@string/section_protection" />
 
     <LinearLayout
+        android:id="@+id/protectCard"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@drawable/bg_card"

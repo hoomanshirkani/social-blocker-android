@@ -71,15 +71,13 @@ jobs:
           if [ -z "$KEYSTORE_B64" ]; then echo "No upload key in secrets, skipping AAB"; exit 0; fi
           echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
           export SB_UPLOAD_KEYSTORE="$RUNNER_TEMP/upload.jks"
-          ./gradlew --no-daemon bundleFullRelease bundleLiteRelease
-          cp app/build/outputs/bundle/fullRelease/app-full-release.aab "SocialBlocker-v${{ steps.ver.outputs.version }}-play.aab"
-          # طرح B: بدون فایروال (فقط اگر گوگل نسخه کامل را به خاطر VpnService رد کند)
-          cp app/build/outputs/bundle/liteRelease/app-lite-release.aab "SocialBlocker-v${{ steps.ver.outputs.version }}-play-nofirewall.aab"
+          # نسخه گوگل‌پلی = lite (بدون فایروال VPN و ضد حذف)
+          ./gradlew --no-daemon bundleLiteRelease
+          cp app/build/outputs/bundle/liteRelease/app-lite-release.aab "SocialBlocker-v${{ steps.ver.outputs.version }}-play.aab"
           rm -f "$RUNNER_TEMP/upload.jks"
           {
             echo "file<<EOF"
             echo "SocialBlocker-v${{ steps.ver.outputs.version }}-play.aab"
-            echo "SocialBlocker-v${{ steps.ver.outputs.version }}-play-nofirewall.aab"
             echo "EOF"
           } >> "$GITHUB_OUTPUT"
 

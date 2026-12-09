@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- طرح B گوگل‌پلی: فایروال VPN حذف شده است -->
+<!-- نسخه گوگل‌پلی: فایروال VPN و ضد حذف (Device admin) حذف شده‌اند -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
@@ -9,6 +9,9 @@
             tools:node="remove" />
         <activity
             android:name=".FirewallActivity"
+            tools:node="remove" />
+        <receiver
+            android:name=".AdminReceiver"
             tools:node="remove" />
     </application>
 </manifest>

@@ -67,7 +67,9 @@ public class HomeActivity extends Activity {
                 : active ? R.string.status_on_title : R.string.status_off_title);
         heroSub.setText(getString(R.string.home_hero_sub, Prefs.getBlocked(this).size()));
 
-        int setupDone = (acc ? 1 : 0) + (isAdmin() ? 1 : 0) + (ServiceGuard.canSelfEnable(this) ? 1 : 0);
+        int setupTotal = BuildConfig.HAS_LOCK ? 3 : 2;
+        int setupDone = (acc ? 1 : 0) + (BuildConfig.HAS_LOCK && isAdmin() ? 1 : 0)
+                + (ServiceGuard.canSelfEnable(this) ? 1 : 0);
         warning.setVisibility(acc ? View.GONE : View.VISIBLE);
         warning.setText(R.string.home_acc_warning);
 
@@ -115,8 +117,8 @@ public class HomeActivity extends Activity {
 
         // بیشتر
         more.removeAllViews();
-        tile(more, "⚙️", R.string.tile_setup, getString(R.string.tile_setup_sub, setupDone, 3),
-                setupDone == 3, v -> startActivity(new Intent(this, MainActivity.class)
+        tile(more, "⚙️", R.string.tile_setup, getString(R.string.tile_setup_sub, setupDone, setupTotal),
+                setupDone == setupTotal, v -> startActivity(new Intent(this, MainActivity.class)
                         .putExtra(MainActivity.EXTRA_MODE, MainActivity.MODE_SETUP)));
         if (Pro.gated()) {
             tile(more, "⭐", R.string.pro_title,
