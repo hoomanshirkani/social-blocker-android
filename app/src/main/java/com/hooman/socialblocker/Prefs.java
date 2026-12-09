@@ -306,7 +306,7 @@ public final class Prefs {
     static void setEyeSmart(Context c, boolean on) { sp(c).edit().putBoolean("eye_smart", on).apply(); }
     /** فایروال هنگام تماس و مسیریابی قانون‌های قطع‌کننده را اعمال نمی‌کند */
     /** بعد از تماس، اپ مسیریابی دوباره جلو صفحه بیاید */
-    static boolean isReturnToNav(Context c) { return sp(c).getBoolean("return_nav", true); }
+    static boolean isReturnToNav(Context c) { return BuildConfig.HAS_DRIVING && sp(c).getBoolean("return_nav", true); }
     static void setReturnToNav(Context c, boolean on) { sp(c).edit().putBoolean("return_nav", on).apply(); }
     static boolean isFwSmart(Context c) { return sp(c).getBoolean("fw_smart", true); }
     static void setFwSmart(Context c, boolean on) { sp(c).edit().putBoolean("fw_smart", on).apply(); }

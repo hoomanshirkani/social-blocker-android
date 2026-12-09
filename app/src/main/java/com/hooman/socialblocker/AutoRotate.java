@@ -20,7 +20,7 @@ final class AutoRotate {
         return c.getSharedPreferences("sb_rotate", Context.MODE_PRIVATE);
     }
 
-    static boolean isEnabled(Context c) { return sp(c).getBoolean("enabled", false); }
+    static boolean isEnabled(Context c) { return BuildConfig.HAS_DRIVING && sp(c).getBoolean("enabled", false); }
 
     static void setEnabled(Context c, boolean on) {
         sp(c).edit().putBoolean("enabled", on).apply();

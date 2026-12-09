@@ -67,7 +67,7 @@ public class HomeActivity extends Activity {
                 : active ? R.string.status_on_title : R.string.status_off_title);
         heroSub.setText(getString(R.string.home_hero_sub, Prefs.getBlocked(this).size()));
 
-        int setupTotal = BuildConfig.HAS_LOCK ? 3 : 2;
+        int setupTotal = 1 + (BuildConfig.HAS_LOCK ? 1 : 0) + (BuildConfig.HAS_DRIVING ? 1 : 0);
         int setupDone = (acc ? 1 : 0) + (BuildConfig.HAS_LOCK && isAdmin() ? 1 : 0)
                 + (ServiceGuard.canSelfEnable(this) ? 1 : 0);
         warning.setVisibility(acc ? View.GONE : View.VISIBLE);
@@ -110,10 +110,12 @@ public class HomeActivity extends Activity {
                 (nf ? getString(R.string.row_nf_on, NotifFilter.getRules(this).size())
                         : getString(R.string.tile_off)) + star, nf,
                 v -> open(NotifFilterActivity.class));
-        boolean drive = Prefs.isReturnToNav(this) || AutoRotate.isEnabled(this);
-        tile(health, "🚗", R.string.rot_title,
-                drive ? getString(R.string.tile_on) : getString(R.string.tile_off), drive,
-                v -> open(RotateActivity.class));
+        if (BuildConfig.HAS_DRIVING) {
+            boolean drive = Prefs.isReturnToNav(this) || AutoRotate.isEnabled(this);
+            tile(health, "🚗", R.string.rot_title,
+                    drive ? getString(R.string.tile_on) : getString(R.string.tile_off), drive,
+                    v -> open(RotateActivity.class));
+        }
 
         // بیشتر
         more.removeAllViews();

@@ -42,7 +42,7 @@ final class ServiceGuard {
     }
 
     static boolean canSelfEnable(Context c) {
-        return c.checkSelfPermission("android.permission.WRITE_SECURE_SETTINGS")
+        return BuildConfig.HAS_DRIVING && c.checkSelfPermission("android.permission.WRITE_SECURE_SETTINGS")
                 == PackageManager.PERMISSION_GRANTED;
     }
 

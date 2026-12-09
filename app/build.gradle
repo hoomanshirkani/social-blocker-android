@@ -44,6 +44,7 @@ android {
         buildConfigField "boolean", "PRO_GATED", System.getenv('SB_UPLOAD_KEYSTORE') ? "true" : "false"
         buildConfigField "boolean", "HAS_FIREWALL", "true"
         buildConfigField "boolean", "HAS_LOCK", "true"
+        buildConfigField "boolean", "HAS_DRIVING", "true"
     }
 
     // full = همه امکانات (GitHub و گوگل‌پلی).
@@ -57,6 +58,7 @@ android {
             dimension "dist"
             buildConfigField "boolean", "HAS_FIREWALL", "false"
             buildConfigField "boolean", "HAS_LOCK", "false" // بدون ضد حذف و قفل تنظیمات
+            buildConfigField "boolean", "HAS_DRIVING", "false" // بدون چرخش صفحه / برگشت به مسیریابی / ADB
         }
     }
 

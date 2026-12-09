@@ -153,6 +153,9 @@ public class MainActivity extends Activity {
             h.findViewById(R.id.protectTitle).setVisibility(View.GONE);
             h.findViewById(R.id.protectCard).setVisibility(View.GONE);
         }
+        if (!BuildConfig.HAS_DRIVING) { // نسخه گوگل‌پلی: بدون راهنمای ADB
+            rowRestore.setVisibility(View.GONE);
+        }
         rowFw.setOnClickListener(v -> startActivity(new Intent(this, FirewallActivity.class)));
         rowEye.setOnClickListener(v -> startActivity(new Intent(this, EyeCareActivity.class)));
         rowDigest.setOnClickListener(v -> startActivity(new Intent(this, DigestActivity.class)));
