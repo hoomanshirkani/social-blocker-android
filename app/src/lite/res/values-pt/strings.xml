@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pro_features">🗓  Tempo livre por dia da semana — ex.: fins de semana das 10h às 22h tudo é permitido\n🌍  Bloqueio de sites nos navegadores (Chrome, Firefox, Samsung, Edge, Brave…)\n👤  Notificações apenas de pessoas escolhidas (Telegram, WhatsApp…)</string>
+    <string name="disc_acc_msg">O Foco e bem-estar usa a API do serviço de acessibilidade do Android para:\n\n• detectar qual app está na tela, para fechar os apps bloqueados e contar o limite diário;\n• ler a barra de endereços dos navegadores compatíveis, apenas para reconhecer os sites que você colocou na sua lista de bloqueio;\n• mostrar a tela de pausa para os olhos e o filtro quente, e adiar as pausas enquanto você navega, está em uma chamada ou digita (só o momento da digitação é registrado, nunca o texto);\n\nEsses dados são processados apenas no seu dispositivo. Nunca são armazenados, coletados, enviados a um servidor nem compartilhados. Você pode desativar o serviço a qualquer momento nas configurações do Android quando o bloqueio estiver desativado.</string>
+    <string name="about_privacy_text">• Sem conta, sem análises, sem banners. Versão do Google Play: um anúncio só aparece se você escolher assistir a um para testar o Pro.\n• Tudo (configurações, apps bloqueados, tempo de uso, notificações reunidas) fica armazenado apenas no seu dispositivo.\n• Nenhum dado pessoal é coletado, enviado a um servidor ou compartilhado.</string>
+    <string name="acc_description">Fecha os apps bloqueados (como Instagram e TikTok) quando são abertos, bloqueia os sites escolhidos e mostra pausas para os olhos.</string>
+    <string name="pro_free_list">Bloqueio de apps, tempo diário, senha, cuidado com os olhos, filtro quente, resumo de notificações.</string>
+    <string name="row_pro_sub">Desbloqueie o tempo livre semanal, o bloqueio de sites e o filtro de remetentes</string>
+</resources>

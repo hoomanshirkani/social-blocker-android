@@ -127,6 +127,7 @@ public class HomeActivity extends Activity {
                     getString(Pro.isOwned(this) ? R.string.pro_owned_sub : R.string.tile_pro_sub),
                     Pro.isOwned(this), v -> open(ProActivity.class));
         }
+        tile(more, "🌐", R.string.lang_title, currentLanguageName(), false, v -> LocaleHelper.pick(this));
         tile(more, "ℹ️", R.string.menu_about, getString(R.string.tile_about_sub), false,
                 v -> open(AboutActivity.class));
     }
@@ -145,6 +146,14 @@ public class HomeActivity extends Activity {
         int m = (int) (6 * getResources().getDisplayMetrics().density);
         lp.setMargins(m, m, m, m);
         g.addView(t, lp);
+    }
+
+    private String currentLanguageName() {
+        String lang = Prefs.getLanguage(this);
+        for (int i = 1; i < LocaleHelper.CODES.length; i++) {
+            if (LocaleHelper.CODES[i].equals(lang)) return LocaleHelper.NAMES[i];
+        }
+        return getString(R.string.lang_system);
     }
 
     private void open(Class<?> c) {

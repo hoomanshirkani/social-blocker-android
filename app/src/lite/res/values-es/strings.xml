@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pro_features">🗓  Tiempo libre por día de la semana — p. ej. fines de semana de 10:00 a 22:00 todo está permitido\n🌍  Bloqueo de sitios web en navegadores (Chrome, Firefox, Samsung, Edge, Brave…)\n👤  Notificaciones solo de personas elegidas (Telegram, WhatsApp…)</string>
+    <string name="disc_acc_msg">Enfoque y bienestar usa la API del servicio de accesibilidad de Android para:\n\n• detectar qué app está en pantalla, para cerrar las apps bloqueadas y contar el límite diario;\n• leer la barra de direcciones de los navegadores compatibles, solo para reconocer los sitios web que pusiste en tu lista de bloqueo;\n• mostrar la pantalla de descanso visual y el filtro cálido, y aplazar los descansos mientras navegas, estás en una llamada o escribes (solo se anota el momento en que escribes, nunca el texto);\n\nEstos datos se procesan solo en tu dispositivo. Nunca se guardan, recopilan, envían a un servidor ni se comparten. Puedes desactivar el servicio en cualquier momento en los ajustes de Android cuando el bloqueo esté desactivado.</string>
+    <string name="about_privacy_text">• Sin cuenta, sin analíticas, sin banners. Versión de Google Play: solo se muestra un anuncio si decides ver uno para probar Pro.\n• Todo (ajustes, apps bloqueadas, tiempo de uso, notificaciones agrupadas) se guarda solo en tu dispositivo.\n• No se recopilan, envían ni comparten datos personales.</string>
+    <string name="acc_description">Cierra las apps bloqueadas (como Instagram y TikTok) cuando se abren, bloquea los sitios web elegidos y muestra descansos visuales.</string>
+    <string name="pro_free_list">Bloqueo de apps, tiempo diario, contraseña, cuidado de la vista, filtro cálido, resumen de notificaciones.</string>
+    <string name="row_pro_sub">Desbloquea el tiempo libre semanal, el bloqueo de sitios web y el filtro de remitentes</string>
+</resources>

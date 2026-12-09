@@ -1,0 +1,31 @@
+Recupere seu tempo e sua atenção. Foco e bem-estar digital ajuda você a usar o celular com intenção — sem conta, sem rastreamento, tudo fica no seu dispositivo.
+
+🚫 BLOQUEIE AS DISTRAÇÕES
+• Bloqueie Instagram, TikTok, YouTube, X ou qualquer outro app com um toque
+• Tempo diário: ex. 30 minutos por dia, depois o app fecha
+• Uma tela tranquila com um poema clássico curto, em vez de um salto repentino para a tela inicial
+• Senha opcional, para que desativar o bloqueio exija um momento de reflexão
+
+👁 CUIDADO COM OS OLHOS
+• Lembretes de pausa (regra 20-20-20) com exercícios suaves para os olhos
+• Modo rigoroso opcional para pausas de verdade
+• Filtro quente que reduz a luz azul, também só à noite
+• Nunca interrompe enquanto você navega, está em uma chamada ou digita
+
+🔔 NOTIFICAÇÕES MAIS CALMAS
+• Resumo de notificações: reúna as notificações e veja todas em UM resumo a cada poucas horas
+• Chamadas, alarmes, navegação e mídia nunca são afetados; a lista é limpa todos os dias
+
+⭐ PRO (COMPRA ÚNICA)
+• Bloqueio de sites no Chrome, Firefox, Samsung Internet, Edge, Brave e outros
+• Tempo livre por dia da semana: ex. fins de semana das 10h às 22h tudo é permitido
+• Notificações apenas das pessoas que você escolher (Telegram, WhatsApp…)
+• Teste o Pro grátis por 24 horas assistindo a um vídeo opcional
+
+🔒 PRIVACIDADE EM PRIMEIRO LUGAR
+• Tudo é processado no seu dispositivo — nada é enviado
+• Sem conta, sem análises, sem banners
+• Código aberto no GitHub
+• Idiomas: Português, English, فارسی, Deutsch, Español, Français, العربية
+
+Usa a API do serviço de acessibilidade para detectar o app na tela (bloqueio, limites de tempo e pausas para os olhos) e lê a barra de endereços dos navegadores compatíveis para bloquear os sites que você escolher. Nenhum dado é coletado ou compartilhado.

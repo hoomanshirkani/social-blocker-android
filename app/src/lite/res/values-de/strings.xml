@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pro_features">🗓  Freie Zeit nach Wochentag — z. B. am Wochenende 10–22 Uhr ist alles erlaubt\n🌍  Websites in Browsern sperren (Chrome, Firefox, Samsung, Edge, Brave…)\n👤  Benachrichtigungen nur von ausgewählten Personen (Telegram, WhatsApp…)</string>
+    <string name="disc_acc_msg">Fokus &amp; Wohlbefinden nutzt die Android-Bedienungshilfen-API, um:\n\n• zu erkennen, welche App gerade angezeigt wird, damit gesperrte Apps geschlossen und das Tageslimit gezählt werden kann;\n• die Adresszeile unterstützter Browser zu lesen, nur um Websites zu erkennen, die du auf deine Sperrliste gesetzt hast;\n• den Augenpausen-Bildschirm und den Warmfilter anzuzeigen und Pausen während Navigation, Anrufen oder beim Tippen zu verschieben (nur der Zeitpunkt des Tippens wird vermerkt, nie der Text);\n\nDiese Daten werden nur auf deinem Gerät verarbeitet. Sie werden nie gespeichert, erhoben, an einen Server gesendet oder mit jemandem geteilt. Du kannst den Dienst jederzeit in den Android-Einstellungen ausschalten, wenn die Sperre aus ist.</string>
+    <string name="about_privacy_text">• Kein Konto, keine Analyse, keine Banner. Google-Play-Version: Werbung nur, wenn du für einen Pro-Test freiwillig ein Video ansiehst.\n• Alles (Einstellungen, gesperrte Apps, Nutzungszeit, gesammelte Benachrichtigungen) wird nur auf deinem Gerät gespeichert.\n• Es werden keine personenbezogenen Daten erhoben, an einen Server gesendet oder geteilt.</string>
+    <string name="acc_description">Schließt gesperrte Apps (z. B. Instagram und TikTok), wenn sie geöffnet werden, sperrt gewählte Websites und zeigt Augenpausen.</string>
+    <string name="pro_free_list">App-Sperre, Tageskontingent, Passwort, Augenschutz, Warmfilter, Benachrichtigungs-Digest.</string>
+    <string name="row_pro_sub">Freie Zeit nach Wochentag, Website-Sperre und Absenderfilter freischalten</string>
+</resources>

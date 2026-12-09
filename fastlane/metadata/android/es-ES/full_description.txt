@@ -1,0 +1,31 @@
+Recupera tu tiempo y tu atención. Enfoque y bienestar digital te ayuda a usar el móvil con intención — sin cuenta, sin rastreo, todo se queda en tu dispositivo.
+
+🚫 BLOQUEA LAS DISTRACCIONES
+• Bloquea Instagram, TikTok, YouTube, X o cualquier otra app con un toque
+• Tiempo diario: p. ej. 30 minutos al día y después la app se cierra
+• Una pantalla tranquila con un breve poema clásico en lugar de un salto brusco al inicio
+• Contraseña opcional, para que desactivar el bloqueo requiera pensarlo un momento
+
+👁 CUIDADO DE LA VISTA
+• Recordatorios de descanso (regla 20-20-20) con ejercicios visuales suaves
+• Modo estricto opcional para descansos de verdad
+• Filtro cálido que reduce la luz azul, también solo de noche
+• Nunca interrumpe mientras navegas, hablas por teléfono o escribes
+
+🔔 NOTIFICACIONES MÁS TRANQUILAS
+• Resumen de notificaciones: agrúpalas y míralas todas en UN resumen cada pocas horas
+• Llamadas, alarmas, navegación y multimedia nunca se tocan; la lista se borra cada día
+
+⭐ PRO (PAGO ÚNICO)
+• Bloqueo de sitios web en Chrome, Firefox, Samsung Internet, Edge, Brave y más
+• Tiempo libre por día de la semana: p. ej. fines de semana de 10:00 a 22:00 todo permitido
+• Notificaciones solo de las personas que elijas (Telegram, WhatsApp…)
+• Prueba Pro gratis 24 horas viendo un vídeo opcional
+
+🔒 PRIVACIDAD PRIMERO
+• Todo se procesa en tu dispositivo — no se sube nada
+• Sin cuenta, sin analíticas, sin banners
+• Código abierto en GitHub
+• Idiomas: Español, English, فارسی, Deutsch, Français, Português, العربية
+
+Usa la API del servicio de accesibilidad para detectar la app en pantalla (bloqueo, límites de tiempo y descansos visuales) y lee la barra de direcciones de los navegadores compatibles para bloquear los sitios que elijas. No se recopilan ni se comparten datos.

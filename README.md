@@ -1,4 +1,6 @@
-# Social Blocker + Eye Protector + Firewall (Android)
+# Focus & Digital Wellbeing — تمرکز و سلامت دیجیتال (Android)
+
+> Formerly "Social Blocker + Eye Protector + Firewall". Languages: English, فارسی, Deutsch, Español, Français, Português, العربية.
 
 **[English](#english) | [فارسی](#فارسی)**
 

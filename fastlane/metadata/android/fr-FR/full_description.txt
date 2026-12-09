@@ -1,0 +1,31 @@
+Reprenez votre temps et votre attention. Focus et bien-être numérique vous aide à utiliser votre téléphone de façon consciente — sans compte, sans pistage, tout reste sur votre appareil.
+
+🚫 BLOQUER LES DISTRACTIONS
+• Bloquez Instagram, TikTok, YouTube, X ou toute autre appli d'un geste
+• Temps quotidien : par ex. 30 minutes par jour, puis l'appli se ferme
+• Un écran apaisant avec un court poème classique au lieu d'un retour brutal à l'accueil
+• Mot de passe facultatif, pour que désactiver le blocage demande un instant de réflexion
+
+👁 PROTECTION DES YEUX
+• Rappels de pause (règle 20-20-20) avec des exercices doux pour les yeux
+• Mode strict facultatif pour des pauses vraiment prises
+• Filtre chaud qui réduit la lumière bleue, aussi uniquement la nuit
+• Ne dérange jamais pendant la navigation, un appel ou la saisie
+
+🔔 DES NOTIFICATIONS PLUS CALMES
+• Résumé des notifications : regroupez-les et voyez-les toutes dans UN résumé toutes les quelques heures
+• Appels, alarmes, navigation et médias ne sont jamais touchés ; la liste est vidée chaque jour
+
+⭐ PRO (ACHAT UNIQUE)
+• Blocage de sites dans Chrome, Firefox, Samsung Internet, Edge, Brave et d'autres
+• Temps libre par jour de la semaine : par ex. le week-end de 10 h à 22 h tout est permis
+• Notifications uniquement des personnes choisies (Telegram, WhatsApp…)
+• Essayez Pro gratuitement 24 heures en regardant une vidéo facultative
+
+🔒 LA CONFIDENTIALITÉ D'ABORD
+• Tout est traité sur votre appareil — rien n'est envoyé
+• Pas de compte, pas d'analyse, pas de bannières
+• Open source sur GitHub
+• Langues : Français, English, فارسی, Deutsch, Español, Português, العربية
+
+Utilise l'API du service d'accessibilité pour détecter l'appli à l'écran (blocage, limites de temps et pauses pour les yeux) et lit la barre d'adresse des navigateurs pris en charge pour bloquer les sites que vous choisissez. Aucune donnée n'est collectée ni partagée.

@@ -1,27 +1,31 @@
-Hol dir deine Zeit und Aufmerksamkeit zurück – ohne Konto, ohne Tracking, ohne Banner.
+Hol dir deine Zeit und Aufmerksamkeit zurück. Fokus & digitales Wohlbefinden hilft dir, dein Handy bewusst zu nutzen — ohne Konto, ohne Tracking, alles bleibt auf deinem Gerät.
 
-🚫 SOCIAL-MEDIA-BLOCKER
-• Instagram, TikTok, YouTube, X und jede andere App mit einem Tipp sperren
+🚫 ABLENKUNGEN SPERREN
+• Instagram, TikTok, YouTube, X oder jede andere App mit einem Tipp sperren
 • Tageskontingent: z. B. 30 Minuten pro Tag, danach wird die App geschlossen
-• Ein ruhiger Bildschirm mit einem kurzen Gedicht statt eines plötzlichen Sprungs zum Startbildschirm
+• Ein ruhiger Bildschirm mit einem kurzen klassischen Gedicht statt eines plötzlichen Sprungs zum Startbildschirm
+• Optionales Passwort, damit das Ausschalten einen Moment Nachdenken braucht
 
 👁 AUGENSCHUTZ
-• Pausenerinnerungen (20-20-20) mit optionalem strengem Pausenbildschirm
-• Warmer Bildschirmfilter
+• Pausenerinnerungen (20-20-20-Regel) mit sanften Augenübungen
+• Optionaler strenger Modus für Pausen, die du wirklich machst
+• Warmer Bildschirmfilter gegen blaues Licht, auf Wunsch nur nachts
+• Stört nie beim Navigieren, Telefonieren oder Tippen
+
+🔔 RUHIGERE BENACHRICHTIGUNGEN
+• Benachrichtigungs-Digest: sammelt Benachrichtigungen und zeigt alle alle paar Stunden in EINER Zusammenfassung
+• Anrufe, Wecker, Navigation und Medien bleiben unberührt; die Liste wird täglich geleert
 
 ⭐ PRO (EINMALKAUF)
 • Websites sperren in Chrome, Firefox, Samsung Internet, Edge, Brave und mehr
 • Freie Zeit nach Wochentag: z. B. am Wochenende 10–22 Uhr ist alles erlaubt
 • Benachrichtigungen nur von ausgewählten Personen (Telegram, WhatsApp…)
-
-🔔 BENACHRICHTIGUNGS-DIGEST
-• Sammelt Benachrichtigungen und zeigt alle alle paar Stunden in EINER Zusammenfassung
-• Anrufe, Wecker und Medien bleiben unberührt; täglich automatisch gelöscht
+• Pro 24 Stunden gratis testen mit einem freiwilligen Video
 
 🔒 DATENSCHUTZ ZUERST
-• Alles wird auf deinem Gerät verarbeitet
+• Alles wird auf deinem Gerät verarbeitet — nichts wird hochgeladen
 • Kein Konto, keine Analyse, keine Banner
-• Pro: einmaliger Kauf – oder ein freiwilliges Video ansehen und Pro 24 Stunden gratis testen
 • Open Source auf GitHub
+• Sprachen: Deutsch, English, فارسی, Español, Français, Português, العربية
 
-Nutzt die Bedienungshilfen-API (Accessibility Service), um die App im Vordergrund zu erkennen (für Sperren, Zeitlimits und Augenpausen) und liest die Adresszeile unterstützter Browser, um die von dir gewählten Websites zu sperren. Es werden keine Daten erhoben oder weitergegeben.
+Nutzt die Bedienungshilfen-API, um die App im Vordergrund zu erkennen (für Sperren, Zeitlimits und Augenpausen), und liest die Adresszeile unterstützter Browser, um die von dir gewählten Websites zu sperren. Es werden keine Daten erhoben oder weitergegeben.

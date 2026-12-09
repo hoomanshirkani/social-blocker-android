@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- نام برنامه ترجمه نمی‌شود چون سرویس با همین متن تنظیمات را تشخیص می‌دهد -->
-    <string name="app_name" translatable="false">Social Blocker + Eye Protector + Firewall</string>
+    <string name="app_name">Focus &amp; Digital Wellbeing</string>
 
     <string name="acc_description">Closes blocked apps (like Instagram and TikTok) when they are opened, and prevents disabling or uninstalling this app from Settings without the password.</string>
     <string name="admin_explanation">While device admin is active, this app cannot be uninstalled without the password.</string>
@@ -9,7 +9,7 @@
     <string name="search_hint">🔍 Search apps…</string>
     <string name="blocked_title">This app is blocked</string>
     <string name="blocked_settings_title">Settings are locked 🔒</string>
-    <string name="blocked_settings">This setting is protected because \"Lock settings\" is on in Social Blocker.\n\nTo change it: open Social Blocker → Turn off blocking (password) → then come back here.</string>
+    <string name="blocked_settings">This setting is protected because \"Lock settings\" is on in Focus &amp; Wellbeing.\n\nTo change it: open Focus &amp; Wellbeing → Turn off blocking (password) → then come back here.</string>
     <string name="blocked_msg">%1$s is blocked.\nDo something useful instead 💪</string>
     <string name="go_home">Go to home screen</string>
     <string name="protect_label">Protect settings (prevent disabling/uninstalling this app)</string>
@@ -146,8 +146,8 @@
     <string name="chip_clear">✕ Clear all</string>
     <string name="toast_selected">%1$d apps selected</string>
     <string name="blocked_uninstall_title">Uninstall is locked 🔒</string>
-    <string name="blocked_uninstall">Social Blocker can\'t be uninstalled while blocking is on — that is what keeps it working.\n\nTo uninstall: open Social Blocker → Turn off blocking (password) → Settings → Device admin apps → deactivate Social Blocker → uninstall.</string>
-    <string name="open_app">Open Social Blocker</string>
+    <string name="blocked_uninstall">Focus &amp; Wellbeing can\'t be uninstalled while blocking is on — that is what keeps it working.\n\nTo uninstall: open Focus &amp; Wellbeing → Turn off blocking (password) → Settings → Device admin apps → deactivate Focus &amp; Wellbeing → uninstall.</string>
+    <string name="open_app">Open Focus &amp; Wellbeing</string>
     <string name="fw_toast_app">🌐 %1$s has no internet — blocked by the firewall</string>
     <string name="fw_toast_sched">🌐 Internet is closed by the schedule — opens in %1$s</string>
     <string name="toast_unlocked">🔓 Unlocked for 5 minutes</string>
@@ -238,7 +238,7 @@
     <string name="fw_st_none">No app has a rule yet — tap an app below</string>
     <string name="chip_fw_all">🚫 All → always blocked</string>
     <string name="chip_fw_none">✕ All → free</string>
-    <string name="launcher_name" translatable="false">Social Blocker+</string>
+    <string name="launcher_name">Focus &amp; Wellbeing</string>
     <string name="fw_screen_on_label">While the screen is on</string>
     <string name="fw_grace_label">After leaving the app, keep internet for</string>
     <string name="fw_grace_sub">So you can switch between apps or copy and paste. Then it is cut until you open the app again.</string>
@@ -281,7 +281,7 @@
     <string name="digest_section_settings">SETTINGS</string>
     <string name="digest_enable">Collect notifications</string>
     <string name="digest_enable_sub">Notifications are removed from the shade and shown together inside one summary notification (expand it to read them all)</string>
-    <string name="digest_access_needed">⚠️ Notification access is needed — tap here and turn on Social Blocker+ (on Android 13+, \"Allow restricted settings\" may be needed first)</string>
+    <string name="digest_access_needed">⚠️ Notification access is needed — tap here and turn on Focus &amp; Wellbeing (on Android 13+, \"Allow restricted settings\" may be needed first)</string>
     <string name="digest_interval_label">Show a summary</string>
     <string name="digest_clear_label">Clear everything every day at</string>
     <string name="digest_exceptions_row">Always show directly: %1$d apps (tap to choose)</string>
@@ -316,16 +316,16 @@
     <string name="copy_command">Copy command</string>
     <string name="copied">Copied ✓</string>
     <string name="guard_channel">Important alerts</string>
-    <string name="guard_title">⚠️ Social Blocker+ was turned off</string>
+    <string name="guard_title">⚠️ Focus &amp; Wellbeing was turned off</string>
     <string name="guard_text">Android turned the accessibility service off (e.g. after a restart, or because Advanced Protection is on). Blocking and eye care do not work until it is on again — tap to turn it on.</string>
     <string name="disc_agree">Agree</string>
     <string name="disc_decline">No thanks</string>
     <string name="disc_acc_title">Accessibility permission</string>
-    <string name="disc_acc_msg">Social Blocker+ uses the Android Accessibility Service API to:\n\n• detect which app is currently on screen, so blocked apps can be closed and the daily time limit can be counted;\n• read the address bar of supported browsers, only to recognise websites you put on your block list;\n• read the text of Settings and installer screens, only to recognise screens that would turn this app off or uninstall it while you have blocking on (\"Lock settings\");\n• show the eye-care break screen and the warm screen filter, and postpone breaks while you navigate, are in a call or are typing (only the time of typing is noted, never the text);\n• tell the firewall which app you are using (\"only while in use\" rule).\n\nThis data is processed only on your device. It is never stored, collected, sent to a server or shared with anyone. You can turn the service off at any time in Android Settings when blocking is off.</string>
+    <string name="disc_acc_msg">Focus &amp; Wellbeing uses the Android Accessibility Service API to:\n\n• detect which app is currently on screen, so blocked apps can be closed and the daily time limit can be counted;\n• read the address bar of supported browsers, only to recognise websites you put on your block list;\n• read the text of Settings and installer screens, only to recognise screens that would turn this app off or uninstall it while you have blocking on (\"Lock settings\");\n• show the eye-care break screen and the warm screen filter, and postpone breaks while you navigate, are in a call or are typing (only the time of typing is noted, never the text);\n• tell the firewall which app you are using (\"only while in use\" rule).\n\nThis data is processed only on your device. It is never stored, collected, sent to a server or shared with anyone. You can turn the service off at any time in Android Settings when blocking is off.</string>
     <string name="disc_vpn_title">Local VPN (firewall)</string>
     <string name="disc_vpn_msg">The firewall uses the Android VpnService to create a local VPN on your device. Traffic of the apps you choose is routed into this local VPN and refused, so those apps have no internet.\n\nNo traffic is sent to any server, nothing is inspected, logged, collected or shared. All other apps connect to the internet directly as usual.</string>
     <string name="disc_notif_title">Notification access</string>
-    <string name="disc_notif_msg">For the notification digest, Social Blocker+ reads the notifications of other apps (app name, title, text and time), removes them from the notification shade and shows them together in one summary notification.\n\nThis data stays only on your device, is deleted automatically every day and is never sent to a server or shared. Calls, alarms and media notifications are not touched.</string>
+    <string name="disc_notif_msg">For the notification digest, Focus &amp; Wellbeing reads the notifications of other apps (app name, title, text and time), removes them from the notification shade and shows them together in one summary notification.\n\nThis data stays only on your device, is deleted automatically every day and is never sent to a server or shared. Calls, alarms and media notifications are not touched.</string>
     <string name="disc_admin_title">Uninstall protection</string>
     <string name="disc_admin_msg">Activating device admin only prevents this app from being uninstalled while it is active. It is your own choice and helps you keep your commitment.\n\nThe app uses no device-admin policies (it cannot lock, wipe or change your phone) and collects no data. You can deactivate it in Settings › Device admin apps when blocking is off.</string>
     <string name="menu_about">About &amp; privacy</string>
@@ -335,7 +335,7 @@
     <string name="about_privacy_full">Full privacy policy ›</string>
     <string name="about_impressum_header">IMPRESSUM / LEGAL NOTICE</string>
     <string name="about_source">Source code on GitHub ›</string>
-    <string name="pro_title">Social Blocker Pro</string>
+    <string name="pro_title">Focus &amp; Wellbeing Pro</string>
     <string name="pro_sub">One-time purchase · no subscription · no banners</string>
     <string name="pro_owned_title">Pro is active ⭐</string>
     <string name="pro_owned_sub">Thank you for your support!</string>
@@ -351,7 +351,7 @@
     <string name="pro_note">Paid once through Google Play. Works on all your devices with the same Google account.</string>
     <string name="pro_unavailable">Google Play is not reachable right now. Try again in a moment.</string>
     <string name="pro_needed_title">⭐ Pro feature</string>
-    <string name="pro_needed_msg">This feature is part of Social Blocker Pro — a one-time purchase, no subscription. Or watch one short video and try it free for 24 hours.</string>
+    <string name="pro_needed_msg">This feature is part of Focus &amp; Wellbeing Pro — a one-time purchase, no subscription. Or watch one short video and try it free for 24 hours.</string>
     <string name="pro_see">See Pro</string>
     <string name="row_pro_sub">Unlock weekday free time, website blocking and advanced firewall rules</string>
     <string name="row_ft_title">Free time by weekday</string>

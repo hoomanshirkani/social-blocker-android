@@ -81,12 +81,29 @@ jobs:
             echo "EOF"
           } >> "$GITHUB_OUTPUT"
 
+      # یادداشت انتشار: همه تغییرات از نسخه قبلی (از روی پیام‌های commit)
+      - name: Release notes
+        run: |
+          PREV=$(git describe --tags --abbrev=0 --match 'v[0-9]*' HEAD 2>/dev/null || true)
+          RANGE=${PREV:+$PREV..}HEAD
+          {
+            echo "## What's new / چه چیزهایی عوض شد"
+            echo
+            git log $RANGE --no-merges --pretty=format:'### %s%n%n%b%n' \
+              | grep -v -E '^(Co-Authored-By|Claude-Session):'
+            echo
+            echo "---"
+            echo "Previous version / نسخه قبلی: ${PREV:-—}"
+          } > RELEASE_NOTES.md
+          cat RELEASE_NOTES.md
+
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ steps.ver.outputs.version }}
           name: Social Blocker v${{ steps.ver.outputs.version }}
           generate_release_notes: true
+          body_path: RELEASE_NOTES.md
           files: |
             SocialBlocker-v${{ steps.ver.outputs.version }}.apk
             ${{ steps.aab.outputs.file }}

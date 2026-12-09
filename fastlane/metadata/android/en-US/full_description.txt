@@ -1,27 +1,31 @@
-Take back your time and your attention — no account, no tracking, no banners.
+Take back your time and attention. Focus & Digital Wellbeing helps you use your phone on purpose — no account, no tracking, everything stays on your device.
 
-🚫 SOCIAL MEDIA BLOCKER
-• Block Instagram, TikTok, YouTube, X and any other app with one tap
+🚫 BLOCK DISTRACTIONS
+• Block Instagram, TikTok, YouTube, X or any other app with one tap
 • Daily allowance: e.g. 30 minutes a day, then the app closes
-• A calm screen with a short poem instead of a sudden jump to the home screen
+• A calm screen with a short classic poem instead of a sudden jump to the home screen
+• Optional password, so turning blocking off takes a moment of thought
 
-👁 EYE PROTECTOR
-• Break reminders (20-20-20 style) with an optional strict break screen
-• Warm screen filter
+👁 EYE CARE
+• Break reminders (20-20-20 rule) with gentle eye exercises
+• Optional strict mode for breaks you really take
+• Warm screen filter that reduces blue light, also only at night
+• Never interrupts while you navigate, are in a call or are typing
+
+🔔 CALMER NOTIFICATIONS
+• Notification digest: collect notifications and see them all in ONE summary every few hours
+• Calls, alarms, navigation and media are never touched; the list is cleared daily
 
 ⭐ PRO (ONE-TIME PURCHASE)
 • Website blocking in Chrome, Firefox, Samsung Internet, Edge, Brave and more
 • Free time by weekday: e.g. weekends 10:00–22:00 everything is allowed
 • Notifications only from chosen people (Telegram, WhatsApp…)
-
-🔔 NOTIFICATION DIGEST
-• Collects notifications and shows them all in ONE summary notification every few hours
-• Calls, alarms and media are never touched; everything is cleared daily
+• Try Pro free for 24 hours by watching one optional video
 
 🔒 PRIVACY FIRST
-• Everything is processed on your device
+• Everything is processed on your device — nothing is uploaded
 • No account, no analytics, no banners
-• Pro: one-time purchase — or watch one optional video to try Pro free for 24 hours
 • Open source on GitHub
+• Languages: English, فارسی, Deutsch, Español, Français, Português, العربية
 
 Uses the Accessibility Service API to detect the app on screen for blocking, time limits and eye breaks, and reads the address bar of supported browsers to block the websites you choose. No data is collected or shared.

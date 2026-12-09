@@ -89,10 +89,17 @@ public class BlockedActivity extends Activity {
         if (n > 1 && i == lastQuote) i = (i + 1) % n;
         lastQuote = i;
 
+        // فقط به زبان برنامه: فارسی → متن فارسی؛ بقیه زبان‌ها → ترجمه انگلیسی
+        boolean persian = "fa".equals(getResources().getConfiguration().getLocales().get(0).getLanguage());
         ((TextView) findViewById(R.id.quoteFa)).setText(fa[i]);
         ((TextView) findViewById(R.id.quoteEn)).setText(en[i]);
         setAuthor(R.id.quoteByFa, byFa[i]);
         setAuthor(R.id.quoteByEn, byEn[i]);
+        int faVis = persian ? View.VISIBLE : View.GONE, enVis = persian ? View.GONE : View.VISIBLE;
+        findViewById(R.id.quoteFa).setVisibility(faVis);
+        findViewById(R.id.quoteEn).setVisibility(enVis);
+        if (!persian) findViewById(R.id.quoteByFa).setVisibility(View.GONE);
+        if (persian) findViewById(R.id.quoteByEn).setVisibility(View.GONE);
     }
 
     private void setAuthor(int id, String name) {

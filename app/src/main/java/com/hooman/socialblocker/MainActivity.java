@@ -511,22 +511,7 @@ public class MainActivity extends Activity {
     }
 
     private void showLanguageDialog() {
-        final String[] codes = {"", "en", "fa"};
-        String[] names = {getString(R.string.lang_system), "English", "فارسی"};
-        int current = 0;
-        String lang = Prefs.getLanguage(this);
-        for (int i = 0; i < codes.length; i++) if (codes[i].equals(lang)) current = i;
-        new AlertDialog.Builder(this)
-                .setTitle(R.string.lang_title)
-                .setSingleChoiceItems(names, current, (d, which) -> {
-                    d.dismiss();
-                    if (!codes[which].equals(Prefs.getLanguage(this))) {
-                        Prefs.setLanguage(this, codes[which]);
-                        recreate();
-                    }
-                })
-                .setNegativeButton(R.string.cancel, null)
-                .show();
+        LocaleHelper.pick(this);
     }
 
     /** راهنمای یک‌باره ADB برای روشن ماندن سرویس بعد از ری‌استارت */
