@@ -1,0 +1,72 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.11.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preFullReleaseBuild UP-TO-DATE
+> Task :app:mergeFullReleaseJniLibFolders
+> Task :app:mergeFullReleaseNativeLibs NO-SOURCE
+> Task :app:stripFullReleaseDebugSymbols NO-SOURCE
+> Task :app:extractFullReleaseNativeSymbolTables NO-SOURCE
+> Task :app:mergeFullReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:generateFullReleaseBuildConfig
+> Task :app:javaPreCompileFullRelease
+> Task :app:checkFullReleaseDuplicateClasses
+> Task :app:generateFullReleaseResValues
+> Task :app:checkFullReleaseAarMetadata
+> Task :app:mapFullReleaseSourceSetPaths
+> Task :app:generateFullReleaseResources
+> Task :app:packageFullReleaseResources
+> Task :app:createFullReleaseCompatibleScreenManifests
+> Task :app:mergeFullReleaseResources
+> Task :app:extractDeepLinksFullRelease
+> Task :app:parseFullReleaseLocalResources
+> Task :app:processFullReleaseMainManifest
+> Task :app:processFullReleaseManifest
+> Task :app:desugarFullReleaseFileDependencies
+> Task :app:processFullReleaseManifestForPackage
+> Task :app:mergeFullReleaseStartupProfile
+> Task :app:mergeFullReleaseArtProfile
+> Task :app:mergeFullReleaseShaders
+> Task :app:compileFullReleaseShaders NO-SOURCE
+> Task :app:generateFullReleaseAssets UP-TO-DATE
+> Task :app:mergeFullReleaseAssets
+> Task :app:compressFullReleaseAssets
+> Task :app:processFullReleaseResources
+> Task :app:extractFullReleaseVersionControlInfo
+
+> Task :app:compileFullReleaseJavaWithJavac
+/home/runner/work/social-blocker-android/social-blocker-android/app/src/main/java/com/hooman/socialblocker/CarMode.java:62: error: constant string expression required
+                    case UiModeManager.ACTION_ENTER_CAR_MODE:
+                                      ^
+/home/runner/work/social-blocker-android/social-blocker-android/app/src/main/java/com/hooman/socialblocker/CarMode.java:65: error: constant string expression required
+                    case UiModeManager.ACTION_EXIT_CAR_MODE:
+                                      ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+2 errors
+
+> Task :app:compileFullReleaseJavaWithJavac FAILED
+> Task :app:mergeExtDexFullRelease
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1797198182547.json
+[Incubating] Problems report is available at: file:///home/runner/work/social-blocker-android/social-blocker-android/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileFullReleaseJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  Note: Recompile with -Xlint:deprecation for details.
+  Note: Some input files use or override a deprecated API.
+  /home/runner/work/social-blocker-android/social-blocker-android/app/src/main/java/com/hooman/socialblocker/CarMode.java:62: error: constant string expression required
+                      case UiModeManager.ACTION_ENTER_CAR_MODE:
+                                        ^
+  /home/runner/work/social-blocker-android/social-blocker-android/app/src/main/java/com/hooman/socialblocker/CarMode.java:65: error: constant string expression required
+                      case UiModeManager.ACTION_EXIT_CAR_MODE:
+                                        ^
+  2 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+BUILD FAILED in 24s
+26 actionable tasks: 26 executed
