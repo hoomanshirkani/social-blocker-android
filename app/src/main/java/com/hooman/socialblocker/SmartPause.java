@@ -54,6 +54,7 @@ final class SmartPause {
     static boolean driving(Context c) {
         if (NAV_APPS.contains(foreground)) return true;
         if (DriveGuard.navigatingRecently()) return true; // مثلاً وسط مسیریابی تماس آمده
+        if (CarMode.isInCar(c)) return true; // به بلوتوث ماشین وصل است
         UiModeManager um = (UiModeManager) c.getSystemService(Context.UI_MODE_SERVICE);
         if (um != null && um.getCurrentModeType() == Configuration.UI_MODE_TYPE_CAR) return true; // Android Auto / حالت ماشین
         // مسیریابی فعال در پس‌زمینه (نوتیفیکیشن دائمی مسیریابی) — اگر دسترسی نوتیفیکیشن داریم

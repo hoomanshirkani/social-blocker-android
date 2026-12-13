@@ -446,4 +446,12 @@
     <string name="tile_setup_sub">%1$d of %2$d done</string>
     <string name="tile_pro_sub">Unlock everything</string>
     <string name="tile_about_sub">Version, privacy, contact</string>
+    <string name="car_switch">🚗 Auto-rotate while in the car</string>
+    <string name="car_desc">When the phone connects to your car Bluetooth (or Android Auto starts), auto-rotate turns on. When it disconnects after you get out, auto-rotate turns off and the screen goes back to portrait. In the car, eye-care breaks also wait.</string>
+    <string name="car_pick">Choose your car Bluetooth ›</string>
+    <string name="car_selected">Car: %1$s (tap to change)</string>
+    <string name="car_now"> · in the car now ✓</string>
+    <string name="car_pick_title">Which Bluetooth is your car?</string>
+    <string name="car_none_paired">No paired Bluetooth devices. Pair the phone with your car first.</string>
+    <string name="car_need_bt">Allow «Nearby devices» so the app can see when the car Bluetooth connects.</string>
 </resources>

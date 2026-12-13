@@ -120,6 +120,7 @@ public class BlockerService extends AccessibilityService {
     private void connect() {
         driveHandler.removeCallbacks(driveTick);
         driveHandler.postDelayed(driveTick, 2000);
+        CarMode.register(this);
         InputMethodManager imm = (InputMethodManager) getSystemService(INPUT_METHOD_SERVICE);
         if (imm != null) {
             for (InputMethodInfo info : imm.getEnabledInputMethodList()) ignored.add(info.getPackageName());
@@ -403,6 +404,7 @@ public class BlockerService extends AccessibilityService {
     @Override
     public void onDestroy() {
         driveHandler.removeCallbacks(driveTick);
+        CarMode.unregister(this);
         if (eyeCare != null) eyeCare.destroy();
         eyeCare = null;
         instance = null;

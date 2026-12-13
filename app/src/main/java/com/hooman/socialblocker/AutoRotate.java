@@ -46,11 +46,19 @@ final class AutoRotate {
     static void onForeground(Context c, String pkg) {
         try {
             if (pkg == null || NEUTRAL.contains(pkg) || pkg.equals(c.getPackageName())) return;
+            if (CarMode.isInCar(c)) return; // در ماشین چرخش همیشه روشن می‌ماند
             if (!isEnabled(c) || !canWrite(c)) return;
             // وسط تماس یا صفحه تماس: چرخش را تغییر نده تا Waze بعد از تماس همان‌طور بماند
             if (SmartPause.inCall(c) || DriveGuard.CALL_APPS.contains(pkg)) return;
             if (getApps(c).contains(pkg)) turnOn(c);
             else restore(c);
+        } catch (Throwable ignored) {}
+    }
+
+    /** ورود به ماشین: چرخش روشن، مستقل از لیست اپ‌ها */
+    static void forceOn(Context c) {
+        try {
+            if (canWrite(c)) turnOn(c);
         } catch (Throwable ignored) {}
     }
 
@@ -64,6 +72,7 @@ final class AutoRotate {
     /** فقط اگر خودمان روشن کرده بودیم خاموش کن و صفحه را عمودی کن */
     static void restore(Context c) {
         try {
+            if (CarMode.isInCar(c)) return;
             if (!sp(c).getBoolean("we_turned_on", false) || !canWrite(c)) return;
             sp(c).edit().putBoolean("we_turned_on", false).apply();
             Settings.System.putInt(c.getContentResolver(), Settings.System.ACCELEROMETER_ROTATION, 0);

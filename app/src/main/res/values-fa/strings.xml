@@ -444,4 +444,12 @@
     <string name="tile_about_sub">نسخه، حریم خصوصی، تماس</string>
     <string name="app_name">تمرکز و سلامت دیجیتال</string>
     <string name="launcher_name">تمرکز و سلامت</string>
+    <string name="car_switch">🚗 چرخش خودکار وقتی در ماشین هستم</string>
+    <string name="car_desc">وقتی گوشی به بلوتوث ماشین وصل می‌شود (یا Android Auto شروع می‌شود)، چرخش خودکار روشن می‌شود. وقتی بعد از پیاده شدن قطع می‌شود، چرخش خاموش و صفحه عمودی می‌شود. در ماشین، استراحت چشم هم صبر می‌کند.</string>
+    <string name="car_pick">بلوتوث ماشینت را انتخاب کن ›</string>
+    <string name="car_selected">ماشین: %1$s (برای تغییر بزن)</string>
+    <string name="car_now"> · الان در ماشین ✓</string>
+    <string name="car_pick_title">کدام بلوتوث مال ماشین است؟</string>
+    <string name="car_none_paired">هیچ دستگاه بلوتوث جفت‌شده‌ای نیست. اول گوشی را با ماشین جفت کن.</string>
+    <string name="car_need_bt">مجوز «دستگاه‌های نزدیک» را بده تا اپ بفهمد کی به بلوتوث ماشین وصل شدی.</string>
 </resources>

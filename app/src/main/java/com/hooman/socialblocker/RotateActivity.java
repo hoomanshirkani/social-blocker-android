@@ -54,6 +54,14 @@ public class RotateActivity extends Activity {
         });
         perm.setOnClickListener(v -> askPermission());
         findViewById(R.id.rotPick).setOnClickListener(v -> pick());
+        Switch car = findViewById(R.id.carSwitch);
+        car.setChecked(CarMode.isEnabled(this));
+        car.setOnCheckedChangeListener((b, on) -> {
+            CarMode.setEnabled(this, on);
+            if (on && !AutoRotate.canWrite(this)) askPermission();
+            if (on && CarMode.getCarAddress(this).isEmpty()) pickCar();
+        });
+        findViewById(R.id.carPick).setOnClickListener(v -> pickCar());
         Switch ret = findViewById(R.id.returnNavSwitch);
         ret.setChecked(Prefs.isReturnToNav(this));
         ret.setOnCheckedChangeListener((b, on) -> Prefs.setReturnToNav(this, on));
@@ -81,7 +89,62 @@ public class RotateActivity extends Activity {
     protected void onResume() {
         super.onResume();
         perm.setVisibility(AutoRotate.canWrite(this) ? View.GONE : View.VISIBLE);
+        bindCar();
         reload();
+    }
+
+    private static final int REQ_BT = 41;
+
+    /** انتخاب بلوتوث ماشین از دستگاه‌های جفت‌شده */
+    private void pickCar() {
+        if (android.os.Build.VERSION.SDK_INT >= 31
+                && checkSelfPermission(android.Manifest.permission.BLUETOOTH_CONNECT)
+                != PackageManager.PERMISSION_GRANTED) {
+            requestPermissions(new String[]{android.Manifest.permission.BLUETOOTH_CONNECT}, REQ_BT);
+            return;
+        }
+        try {
+            android.bluetooth.BluetoothManager bm =
+                    (android.bluetooth.BluetoothManager) getSystemService(BLUETOOTH_SERVICE);
+            android.bluetooth.BluetoothAdapter ad = bm == null ? null : bm.getAdapter();
+            if (ad == null) return;
+            List<android.bluetooth.BluetoothDevice> devs = new ArrayList<>(ad.getBondedDevices());
+            if (devs.isEmpty()) {
+                android.widget.Toast.makeText(this, R.string.car_none_paired, android.widget.Toast.LENGTH_LONG).show();
+                return;
+            }
+            CharSequence[] names = new CharSequence[devs.size()];
+            for (int i = 0; i < names.length; i++) {
+                String n = devs.get(i).getName();
+                names[i] = n == null || n.isEmpty() ? devs.get(i).getAddress() : n;
+            }
+            new AlertDialog.Builder(this)
+                    .setTitle(R.string.car_pick_title)
+                    .setItems(names, (d, w) -> {
+                        CarMode.setCar(this, devs.get(w).getAddress(), names[w].toString());
+                        bindCar();
+                    })
+                    .setNegativeButton(R.string.cancel, null)
+                    .show();
+        } catch (SecurityException e) {
+            android.widget.Toast.makeText(this, R.string.car_need_bt, android.widget.Toast.LENGTH_LONG).show();
+        }
+    }
+
+    @Override
+    public void onRequestPermissionsResult(int code, String[] perms, int[] res) {
+        super.onRequestPermissionsResult(code, perms, res);
+        if (code == REQ_BT && res.length > 0 && res[0] == PackageManager.PERMISSION_GRANTED) pickCar();
+        else if (code == REQ_BT)
+            android.widget.Toast.makeText(this, R.string.car_need_bt, android.widget.Toast.LENGTH_LONG).show();
+    }
+
+    private void bindCar() {
+        String name = CarMode.getCarName(this);
+        String state = CarMode.isInCar(this) ? getString(R.string.car_now) : "";
+        ((TextView) findViewById(R.id.carPick)).setText(name.isEmpty()
+                ? getString(R.string.car_pick)
+                : getString(R.string.car_selected, name) + state);
     }
 
     private void askPermission() {

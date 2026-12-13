@@ -6,6 +6,11 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <!-- چرخش خودکار صفحه فقط در اپ‌های انتخابی -->
     <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+    <!-- تشخیص اتصال به بلوتوث ماشین (چرخش خودکار در ماشین) -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
     <!-- اختیاری؛ فقط با ADB داده می‌شود تا اپ بعد از ری‌استارت سرویسش را خودش روشن کند -->
     <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
 

@@ -111,7 +111,7 @@ public class HomeActivity extends Activity {
                         : getString(R.string.tile_off)) + star, nf,
                 v -> open(NotifFilterActivity.class));
         if (BuildConfig.HAS_DRIVING) {
-            boolean drive = Prefs.isReturnToNav(this) || AutoRotate.isEnabled(this);
+            boolean drive = Prefs.isReturnToNav(this) || AutoRotate.isEnabled(this) || CarMode.isEnabled(this);
             tile(health, "🚗", R.string.rot_title,
                     drive ? getString(R.string.tile_on) : getString(R.string.tile_off), drive,
                     v -> open(RotateActivity.class));
