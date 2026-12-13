@@ -58,24 +58,18 @@ final class CarMode {
         public void onReceive(Context c, Intent i) {
             try {
                 if (!isEnabled(c) || i.getAction() == null) return;
-                switch (i.getAction()) {
-                    case UiModeManager.ACTION_ENTER_CAR_MODE:
-                        enter(c);
-                        break;
-                    case UiModeManager.ACTION_EXIT_CAR_MODE:
-                        leave(c);
-                        break;
-                    case BluetoothDevice.ACTION_ACL_CONNECTED:
-                    case BluetoothDevice.ACTION_ACL_DISCONNECTED: {
-                        BluetoothDevice d = i.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE);
-                        String car = getCarAddress(c);
-                        if (d == null || car.isEmpty() || !car.equalsIgnoreCase(d.getAddress())) return;
-                        if (BluetoothDevice.ACTION_ACL_CONNECTED.equals(i.getAction())) enter(c);
-                        else leave(c);
-                        break;
-                    }
-                    default:
-                        break;
+                String a = i.getAction();
+                if (UiModeManager.ACTION_ENTER_CAR_MODE.equals(a)) {
+                    enter(c);
+                } else if (UiModeManager.ACTION_EXIT_CAR_MODE.equals(a)) {
+                    leave(c);
+                } else if (BluetoothDevice.ACTION_ACL_CONNECTED.equals(a)
+                        || BluetoothDevice.ACTION_ACL_DISCONNECTED.equals(a)) {
+                    BluetoothDevice d = i.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE);
+                    String car = getCarAddress(c);
+                    if (d == null || car.isEmpty() || !car.equalsIgnoreCase(d.getAddress())) return;
+                    if (BluetoothDevice.ACTION_ACL_CONNECTED.equals(a)) enter(c);
+                    else leave(c);
                 }
             } catch (Throwable ignored) {}
         }
